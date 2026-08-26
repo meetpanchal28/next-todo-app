@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "todo" : "abc",
+        "status": true
+    },
+    {
+        "id": 2,
+        "todo" : "def",
+        "status": false
+    }
+]
