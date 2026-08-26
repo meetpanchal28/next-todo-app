@@ -1,12 +1,17 @@
 [
     {
         "id": 1,
-        "todo" : "abc",
+        "todo": "abc",
         "status": true
     },
     {
         "id": 2,
-        "todo" : "def",
+        "todo": "def",
+        "status": false
+    },
+    {
+        "id": 3,
+        "todo": "this is new todo description",
         "status": false
     }
 ]
